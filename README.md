@@ -1,6 +1,6 @@
-# 🔐 Kubernetes RBAC and Secure Access Lab
+# 🔐 Kubernetes RBAC and Secure Access 
 
-A hands-on lab demonstrating Role-Based Access Control (RBAC) in Kubernetes — covering namespace isolation, service accounts, roles, role bindings, and permission testing.
+A hands-on  demonstrating Role-Based Access Control (RBAC) in Kubernetes — covering namespace isolation, service accounts, roles, role bindings, and permission testing.
 
 ---
 
@@ -25,7 +25,7 @@ A hands-on lab demonstrating Role-Based Access Control (RBAC) in Kubernetes — 
 
 ## 🧭 Overview
 
-This lab demonstrates how to implement secure access control in a Kubernetes cluster using RBAC. We create three isolated environments (development, production, testing) and configure different levels of access for each team.
+This  demonstrates how to implement secure access control in a Kubernetes cluster using RBAC. We create three isolated environments (development, production, testing) and configure different levels of access for each team.
 
 | Team | Namespace | Access Level |
 |---|---|---|
@@ -82,7 +82,7 @@ kubectl get pods -n kube-system
 
 ---
 
-## 📁 Lab Structure
+## 📁  Structure
 
 ```
 rbac-lab/
